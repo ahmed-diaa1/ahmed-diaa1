@@ -22,4 +22,9 @@ I work on the offensive side of networks: Kerberos and Active Directory, DNS and
 - [autopt-research](https://github.com/ahmed-diaa1/autopt-research) — phase 1 research on automated penetration testing
 - [vip-shield](https://github.com/ahmed-diaa1/vip-shield) — graduation project: a score for your own digital security
 
-[LinkedIn](https://www.linkedin.com/in/ahmed-diaa-3571352bb) · [X](https://x.com/AhmedDiaaATAK1)
+**Elsewhere**
+
+- [LinkedIn](https://www.linkedin.com/in/ahmed-diaa-3571352bb)
+- [X](https://x.com/AhmedDiaaATAK1)
+- [Instagram](https://www.instagram.com/ad.atak1/)
+- [Threads](https://www.threads.com/@ad.atak1)
