@@ -1,5 +1,7 @@
 # Ahmed Diaa
 
+![Ahmed Diaa, Network & Cyber Security](profile-header.png)
+
 Network and Cyber Security student at SUTech Elsewedy University, Cairo.
 
 I work on the offensive side of networks: Kerberos and Active Directory, DNS and web reconnaissance, TLS. When a tool I rely on is broken in a way that costs me time, I fix it, test it, and publish the fix with the original author credited.

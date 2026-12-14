@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+  <rect width="1280" height="320" fill="#0b0f14"/>
+  <rect x="0" y="0" width="1280" height="1" fill="#3fb950"/>
+
+  <g font-family="DejaVu Sans Mono, Liberation Mono, monospace" text-anchor="start">
+    <text x="72" y="70" font-size="20" fill="#3fb950">ahmed@sec:~$ whoami</text>
+
+    <text x="72" y="148" font-size="62" font-weight="bold" fill="#e6edf3" letter-spacing="1">Ahmed Diaa</text>
+
+    <text x="72" y="196" font-size="26" fill="#8b949e">Network &amp; Cyber Security</text>
+
+    <text x="72" y="252" font-size="20" fill="#3fb950">ahmed@sec:~$</text>
+    <rect x="228" y="236" width="11" height="21" fill="#3fb950"/>
+  </g>
+</svg>
