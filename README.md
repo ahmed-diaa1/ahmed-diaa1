@@ -23,6 +23,7 @@ I work on the offensive side of networks: Kerberos and Active Directory, DNS and
 - [autopt-research](https://github.com/ahmed-diaa1/autopt-research): phase 1 research on automated penetration testing
 - [vip-shield](https://github.com/ahmed-diaa1/vip-shield): graduation project: a score for your own digital security
 - [sshtriage](https://github.com/ahmed-diaa1/sshtriage): reads an sshd log and says which addresses to look at first
+- [certwatch](https://github.com/ahmed-diaa1/certwatch): checks TLS certificates and fails the run when one is broken or expiring
 - [writeups](https://github.com/ahmed-diaa1/writeups): one page per bug I fixed, and what the fix does
 
 **Elsewhere**
