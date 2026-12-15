@@ -25,6 +25,7 @@ I work on the offensive side of networks: Kerberos and Active Directory, DNS and
 - [sshtriage](https://github.com/ahmed-diaa1/sshtriage): reads an sshd log and says which addresses to look at first
 - [certwatch](https://github.com/ahmed-diaa1/certwatch): checks TLS certificates and fails the run when one is broken or expiring
 - [pcapdig](https://github.com/ahmed-diaa1/pcapdig): reads a pcap and prints who talked, what was looked up and what went out in the clear
+- [cidrplan](https://github.com/ahmed-diaa1/cidrplan): audits an IP plan for overlaps, free space and cloud reserved addresses
 - [writeups](https://github.com/ahmed-diaa1/writeups): one page per bug I fixed, and what the fix does
 
 **Elsewhere**
