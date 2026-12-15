@@ -27,6 +27,7 @@ I work on the offensive side of networks: Kerberos and Active Directory, DNS and
 - [pcapdig](https://github.com/ahmed-diaa1/pcapdig): reads a pcap and prints who talked, what was looked up and what went out in the clear
 - [cidrplan](https://github.com/ahmed-diaa1/cidrplan): audits an IP plan for overlaps, free space and cloud reserved addresses
 - [spfcheck](https://github.com/ahmed-diaa1/spfcheck): evaluates a domain's SPF record for a sender address and says which mechanism decided it
+- [krblint](https://github.com/ahmed-diaa1/krblint): lints a krb5.conf for realms without a KDC, weak enctypes and lifetimes that cannot work
 - [writeups](https://github.com/ahmed-diaa1/writeups): one page per bug I fixed, and what the fix does
 
 **Elsewhere**
