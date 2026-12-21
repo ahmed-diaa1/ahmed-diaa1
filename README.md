@@ -1,38 +1,32 @@
 # Ahmed Diaa
 
-![Ahmed Diaa, Network & Cyber Security](profile-header.png)
+Network and Cyber Security student at SUTech Elsewedy University, Cairo. Third year.
 
-Network and Cyber Security student at SUTech Elsewedy University, Cairo.
+I build security tools and web applications in Python, Go, C and on the ESP32. When a tool I rely on breaks in a way that costs me time, I fix it, test the fix, and write up what was wrong.
 
-I work on the offensive side of networks: Kerberos and Active Directory, DNS and web reconnaissance, TLS. When a tool I rely on is broken in a way that costs me time, I fix it, test it, and publish the fix with the original author credited.
+## What I'm working on
 
-**Right now** I am working through the security tools I use day to day and fixing what breaks, and I write up every fix so the reasoning is checkable. VIP Shield, my graduation project, scores a person's own digital security and ranks what to fix first.
+- **secureiot-esp32**: an ESP32 IoT node with MQTT over TLS and mutual authentication, per-device ACLs, signed OTA with rollback, and replay protection.
+- **kayan-store**: a full-stack storefront built from scratch with Flask and SQLite: server-rendered pages, an admin back office, a sandbox card gateway, 61 tests, and Docker.
+- **boxtriage**: a read-only Linux evidence collector that writes a bundle a second person can verify.
+- **writeups**: one page per bug I found in the security tools I use, and what the fix does.
 
-**Forks with fixes I wrote**
+## Projects
 
-- [kerbrute](https://github.com/ahmed-diaa1/kerbrute): realm case, passwords that start with a dash, clock skew reporting
-- [tlsx](https://github.com/ahmed-diaa1/tlsx): input parsing, and two data races in the shared scan options
-- [httprobe](https://github.com/ahmed-diaa1/httprobe): status codes and filtering, stable output order
-- [gau](https://github.com/ahmed-diaa1/gau): `--fp` in JSON output, path blacklisting
-- [unfurl](https://github.com/ahmed-diaa1/unfurl): whitespace, host:port without a scheme, host case
-- [dnsx](https://github.com/ahmed-diaa1/dnsx): comments in resolver files, a documented default that did not match the code
+| Project | What it is |
+| --- | --- |
+| [kayan-store](https://github.com/ahmed-diaa1/kayan-store) | Full-stack storefront: Flask, SQLite, 25 products, admin back office, sandbox card gateway, 61 tests, Docker |
+| [secureiot-esp32](https://github.com/ahmed-diaa1/secureiot-esp32) | ESP32 IoT node: MQTT over TLS with mTLS, per-device ACLs, signed OTA with rollback, replay protection |
+| [boxtriage](https://github.com/ahmed-diaa1/boxtriage) | Read-only Linux evidence collector that writes a bundle a second person can verify |
+| [vip-shield](https://github.com/ahmed-diaa1/vip-shield) | Web app that scores your own digital security and ranks the fixes |
+| [gen211-probability-and-statistics](https://github.com/ahmed-diaa1/gen211-probability-and-statistics) | GEN211 coursework: frequency distributions in Python, curve fitting in MATLAB |
+| [writeups](https://github.com/ahmed-diaa1/writeups) | Notes on the bugs I found in security tools, and the fixes |
 
-**Other work**
+## Stack
 
-- [autopwn-ai](https://github.com/ahmed-diaa1/autopwn-ai): vulnerability discovery agent, built on Ashraf Mostafa's original
-- [autopt-research](https://github.com/ahmed-diaa1/autopt-research): phase 1 research on automated penetration testing
-- [vip-shield](https://github.com/ahmed-diaa1/vip-shield): graduation project: a score for your own digital security
-- [sshtriage](https://github.com/ahmed-diaa1/sshtriage): reads an sshd log and says which addresses to look at first
-- [certwatch](https://github.com/ahmed-diaa1/certwatch): checks TLS certificates and fails the run when one is broken or expiring
-- [pcapdig](https://github.com/ahmed-diaa1/pcapdig): reads a pcap and prints who talked, what was looked up and what went out in the clear
-- [cidrplan](https://github.com/ahmed-diaa1/cidrplan): audits an IP plan for overlaps, free space and cloud reserved addresses
-- [spfcheck](https://github.com/ahmed-diaa1/spfcheck): evaluates a domain's SPF record for a sender address and says which mechanism decided it
-- [krblint](https://github.com/ahmed-diaa1/krblint): lints a krb5.conf for realms without a KDC, weak enctypes and lifetimes that cannot work
-- [writeups](https://github.com/ahmed-diaa1/writeups): one page per bug I fixed, and what the fix does
+Python, Flask, SQLite, C, MATLAB, ESP32, Linux, Wireshark, Burp Suite, MQTT/TLS
 
-**Elsewhere**
+## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/ahmed-diaa-3571352bb)
-- [X](https://x.com/AhmedDiaaATAK1)
-- [Instagram](https://www.instagram.com/ad.atak1/)
-- [Threads](https://www.threads.com/@ad.atak1)
+- GitHub: [github.com/ahmed-diaa1](https://github.com/ahmed-diaa1)
+- LinkedIn: [linkedin.com/in/ahmed-diaa-3571352bb](https://www.linkedin.com/in/ahmed-diaa-3571352bb)
